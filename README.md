@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing **50,000 shipment orders** to track delivery speed, SLA compliance, product-category late fees, and monthly issue trends.
 
-![Logistics Dashboard Overview](dashboard_overview.png)
+![Logistics Dashboard Overview](Dashboard.png)
 
 ## Key Metrics (Headline KPIs)
 * **Total Orders:** 50,000
